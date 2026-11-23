@@ -7,7 +7,7 @@ const articleRow = (t, article) => {
         ? `<img src="${ROOT}${article.image}" alt="${info.title}" loading="lazy">`
         : t.im;
     const meta = [info.author, info.mins ? `${info.mins} ${t.mn}` : ""].filter(Boolean).join(" · ");
-    return `<a class="row" href="#"><div class="ph thumb">${thumb}</div><div class="rb"><span class="ct">${info.kind} · ${info.date}</span><h3 class="hd">${info.title}</h3>${info.excerpt ? `<p>${info.excerpt}</p>` : ""}<span class="mu">${meta}</span><span class="more">${t.rd}</span></div></a>`;
+    return `<a class="row" href="article.html?id=${article.id}"><div class="ph thumb">${thumb}</div><div class="rb"><span class="ct">${info.kind} · ${info.date}</span><h3 class="hd">${info.title}</h3>${info.excerpt ? `<p>${info.excerpt}</p>` : ""}<span class="mu">${meta}</span><span class="more">${t.rd}</span></div></a>`;
 };
 
 const SECTIONS = {
