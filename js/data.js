@@ -9,7 +9,7 @@ const PLAYS = [
         id: "waiting-for-godot",
         tag: "t1",
         buy: "https://taaghche.com/book/23147/%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%DA%AF%D9%88%D8%AF%D9%88",
-        image: "../assets/images/waiting-for-Godot.webp",
+        image: "assets/images/waiting-for-Godot.webp",
         fa: { title: "انتظار برای گدوت", author: "ساموئل بکت", year: "۱۹۵۲", desc: "دو مرد کنار یک درخت منتظر کسی به نام گدوت‌اند که هرگز از راه نمی‌رسد." },
         en: { title: "Waiting for Godot", author: "Samuel Beckett", year: "1952", desc: "Two men wait by a tree for someone named Godot, who never arrives." }
     },
