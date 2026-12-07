@@ -223,7 +223,7 @@ const ARTICLES = [
 const playCard = (t, play) => {
     const info = play[state.lang];
     const cover = play.image
-        ? `<img src="${play.image}" alt="${info.title}" loading="lazy">`
+        ? `<img src="${ROOT}${play.image}" alt="${info.title}" loading="lazy">`
         : t.cv;
     const title = info ? info.title : t.pt;
     const credit = info ? `${info.author} · ${info.year}` : t.pa;
