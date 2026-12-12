@@ -10,7 +10,7 @@ function noticeHtml(t) {
 
 function galleryHtml(info) {
     if (!show.gallery || !show.gallery.length) return "";
-    return `<div class="gallery">${show.gallery.map((src) => `<div class="shot"><img src="${src}" alt="${info.title}" loading="lazy"></div>`).join("")}</div>`;
+    return `<div class="gallery">${show.gallery.map((src) => `<div class="shot"><img src="${ROOT}${src}" alt="${info.title}" loading="lazy"></div>`).join("")}</div>`;
 }
 
 function teaserHtml(t) {
@@ -31,7 +31,7 @@ function renderDetail(t) {
     detailBox.innerHTML = `
         <a class="mu" href="performances.html">${t.pdBack}</a>
         <div class="detail">
-            <div class="ph cover"><img src="${show.image}" alt="${info.title}"></div>
+            <div class="ph cover"><img src="${ROOT}${show.image}" alt="${info.title}"></div>
             <div class="di">
                 <span class="tag">${t[show.status]}</span>
                 <h1 class="hd">${info.title}</h1>
