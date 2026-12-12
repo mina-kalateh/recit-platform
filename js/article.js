@@ -21,7 +21,7 @@ function renderArticle(t) {
             ${info.excerpt ? `<p class="lead">${info.excerpt}</p>` : ""}
             ${meta ? `<span class="mu">${meta}</span>` : ""}
         </div>
-        ${article.image ? `<div class="ph hero-img"><img src="${article.image}" alt="${info.title}"></div>` : ""}
+        ${article.image ? `<div class="ph hero-img"><img src="${ROOT}${article.image}" alt="${info.title}"></div>` : ""}
         <div class="prose">${body}</div>
         ${commentsHtml(t, commentsKey)}`;
 }
