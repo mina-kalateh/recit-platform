@@ -17,7 +17,7 @@ const PLAYS = [
         id: "death-of-a-salesman",
         tag: "t2",
         buy: "https://taaghche.com/book/83635/%D9%85%D8%B1%DA%AF-%D9%81%D8%B1%D9%88%D8%B4%D9%86%D8%AF%D9%87",
-        image: "../assets/images/death-of-a-salesman.webp",
+        image: "assets/images/death-of-a-salesman.webp",
         fa: { title: "مرگ یک فروشنده", author: "آرتور میلر", year: "۱۹۴۹", desc: "نمایشنامه مرگ فروشنده روایت مرد فروشنده‌ای است که سال‌ها به همسرش خیانت می‌کند و حالا در واپسین روزهای زندگی از این کار پشیمان می‌شود و قصد دارد به همسرش بگوید." },
         en: { title: "Death of a salesman", author: "Arthur Miller", year: "1949", desc: "The play *Death of a Salesman* tells the story of a salesman who has been unfaithful to his wife for years; now, in the final days of his life, he regrets his actions and intends to confess to her." }
     },
@@ -25,7 +25,7 @@ const PLAYS = [
         id: "amiz-ghalamdon",
         tag: "t3",
         buy: "https://taaghche.com/book/201159/%D8%A2%D9%85%DB%8C%D8%B2-%D9%82%D9%84%D9%85%D8%AF%D9%88%D9%86",
-        image: "../assets/images/amiz-ghalamdon.webp",
+        image: "assets/images/amiz-ghalamdon.webp",
         fa: { title: "آمیز قلمدون", author: "اکبر ‌رادی", year: "۱۳۹۷", desc: "نمایشنامهٔ آمیز قلمدون حاوی داستان زندگی «آقای شکوهی»، پیرمردی بازنشسته و اهل فرهنگ و ادب و همسرش «شوکت خانم» است. آقای شکوهی و همسرش زندگی ساده‌ای دارند." },
         en: { title: "Amiz Ghalamdon", author: "Akbar Radi", year: "1397", desc: "The play *Amiz Ghalamdun* tells the story of the lives of Mr. Shokuhi—an elderly, retired man with an appreciation for culture and literature—and his wife, Shokat Khanum. Mr. Shokuhi and his wife lead a simple life." }
 
@@ -35,7 +35,7 @@ const PLAYS = [
         id: "oedipus-rex",
         tag: "t1",
         buy: "https://taaghche.com/book/203475/%D8%A7%D8%AF%DB%8C%D9%BE",
-        image: "../assets/images/oedipus-rex_poster.webp",
+        image: "assets/images/oedipus-rex_poster.webp",
         fa: { title: "ادیپ شهریار", author: "سوفوکل", year: "۲۰۱۵", desc: "«اودیپ شهریار» قسمت اول از یک سه‌گانه با عنوان «افسانه‌های تبای» نوشتهٔ نمایشنامه‌نویس یونانی، سوفوکل است که در ۴۲۹ پیش از میلاد به روی صحنه رفت. این تراژدی دنیای دوگانه و ناهم‌ساز خدایان و آدمیان را نشان داده که هر یک قوانین خاص خود را دارد؛ به عبارت دیگر مسئله‌ای که در این تراژدی مطرح می‌شود، برخورد بشر است با تقدیر." },
         en: { title: "Oedipus Rex", author: "Sophocles", year: "2015", desc: "*Oedipus the King* is the first part of a trilogy titled *The Theban Plays*, written by the Greek playwright Sophocles and first staged in 429 BC. This tragedy depicts a dual and discordant world—comprising both gods and humans—where each realm operates under its own distinct laws; in other words, the central issue explored in this tragedy is humanity’s encounter with fate." }
 
@@ -44,7 +44,7 @@ const PLAYS = [
         id: "the-pillowman",
         tag: "t2",
         buy: "https://www.iranketab.ir/book/748-the-pillowman",
-        image: "../assets/images/the-pillowman.webp",
+        image: "assets/images/the-pillowman.webp",
         fa: { title: "مرد بالشی", author: "مارتین مکدوناق", year: "۲۰۰۳", desc: "کتاب مرد بالشی، نمایشنامه ای نوشته ی مارتین مک دونا است که برای نخستین بار در سال 2003 به چاپ رسید." },
         en: { title: "The Pillowman", author: "Martin McDonagh", year: "2003", desc: "*The Pillowman* is a play written by Martin McDonagh, which was first published in 2003." }
 
