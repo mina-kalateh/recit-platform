@@ -69,10 +69,10 @@ const PERFORMANCES = [
         fa: { title: "قتل آقای هاورشام", director: "فراز ‌غلامی", venue: "پردیس تئاتر موسیقی شهرزاد", when: "از ۴ شهریور · ساعت ۱۸:۰۰", desc: "وقتی در یک شب همه چیز برای یک گروه تئاتر و مخاطبانش به بدترین شکل ممکن پیش می رود.", address: "خیابان حافظ، خیابان نوفل‌لوشاتو،‌ بعد از سفارت ایتالیا، شماره ۷۶" },
         en: { title: "The Murder of Mr Haversham", director: "Faraz Gholami", venue: "Shahrzad theater", when: "From 26 Aug · 18:00", desc: "One night, everything goes wrong in the worst possible way for a theatre company and its audience.", address: "No. 76, Neauphle-le-Château St., Hafez St., after the Italian Embassy" },
         gallery: [
-            "../assets/images/haversham-1.webp",
-            "../assets/images/haversham-2.webp",
-            "../assets/images/haversham-3.webp",
-            "../assets/images/haversham-4.webp"
+            "assets/images/haversham-1.webp",
+            "assets/images/haversham-2.webp",
+            "assets/images/haversham-3.webp",
+            "assets/images/haversham-4.webp"
         ],
         teaser: "../assets/videos/haversham.mp4"
     },
@@ -85,10 +85,10 @@ const PERFORMANCES = [
         fa: { title: "مون‌واک", director: "سجاد ‌داغستانی", venue: "تئاتر هامون", when: "از ۱۴ آذر · ساعت ۲۱:۰۰", desc: "نمایش «مون‌واک» روایت انسان‌هایی است که سال‌ها برای رسیدن به رویاهایشان تلاش کرده‌اند، اما با برداشتن هر قدم، بیشتر از آن‌ها دور شده‌اند.", address: "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱" },
         en: { title: "Moonwalk", director: "Sajad Daghestani", venue: "Hamoon theatre", when: "From 5 Dec · 21:00", desc: "The play 'Moonwalk' tells the story of individuals who have spent years striving to achieve their dreams, yet with every step they take, they find themselves drifting further away from them.", address: "292/1 Palestine Street, below Enghelab Street" },
         gallery: [
-            "../assets/images/moonwalk-1.webp",
-            "../assets/images/moonwalk-2.webp",
-            "../assets/images/moonwalk-3.webp",
-            "../assets/images/moonwalk-4.webp"
+            "assets/images/moonwalk-1.webp",
+            "assets/images/moonwalk-2.webp",
+            "assets/images/moonwalk-3.webp",
+            "assets/images/moonwalk-4.webp"
         ]
 
     },
@@ -101,10 +101,10 @@ const PERFORMANCES = [
         fa: { title: "شولباسی", director: "عقیل ‌زمانی", venue: "تئاتر هامون", when: "از ۴ آبان تا ۱۵ آبان · ساعت ۱۸:۳۰", desc: "در سبد لباس یک خانه، لباس‌هایی زندگی مخفی و کاملا انسانی خودشان را دارند. عاشق می‌شوند، رقابت می‌کنند، می‌ترسند و به هم پناه می‌برند. وقتی ماشین لباس‌شویی مثل موجودی اسرار‌آمیز و ترسناک وارد دنیای‌شان می‌شود، این جمع کوچک باید بین وحشت از ناشناخته و کشف صمیمیتی تازه دست و پا بزنند.", address: "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱" },
         en: { title: "Shoolbasi", director: "Aghil Zamani", venue: "Hamoon theatre", when: "From 25 Dec Until 6 Nov · 18:30", desc: "Inside a household laundry basket, garments lead their own secret, distinctly human lives. They fall in love, compete, experience fear, and seek refuge in one another. When a washing machine—like some mysterious and terrifying creature—enters their world, this small community must navigate the tension between the dread of the unknown and the discovery of a newfound intimacy.", address: "Palestine Street, below Enghelab Street, No. 292/1" },
         gallery: [
-            "../assets/images/Shoolbasi-1.webp",
-            "../assets/images/Shoolbasi-2.webp",
-            "../assets/images/Shoolbasi-3.webp",
-            "../assets/images/Shoolbasi-4.webp"
+            "assets/images/Shoolbasi-1.webp",
+            "assets/images/Shoolbasi-2.webp",
+            "assets/images/Shoolbasi-3.webp",
+            "assets/images/Shoolbasi-4.webp"
         ]
     },
     {
@@ -116,10 +116,10 @@ const PERFORMANCES = [
         fa: { title: "شاه رگ", director: "شادی ‌امیری", venue: "تئاتر هامون", when: "از ۸ آذر · ساعت ۱۹:۰۰", desc: "در شبی طوفانی مردی که به دختر کوچکِ لیدی مالوری علاقمند شده برای ضیافت شام به عمارت آنها میاید ، اما اینجا یک شام ساده ، تبدیل به صحنه ای می‌شود که هیچ کس برای آن آماده نیست.", address: "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱" },
         en: { title: "Life Line", director: "Shadi Amiri", venue: "Hamoon theatre", when: "From 29 Nov · 19:00", desc: "On a stormy night, a man who has taken an interest in Lady Mallory’s young daughter arrives at their mansion for dinner—but what begins as a simple meal turns into a scene for which no one is prepared.", address: "292/1 Palestine Street, below Enghelab Street" },
         gallery: [
-            "../assets/images/shahrag-1.webp",
-            "../assets/images/shahrag-2.webp",
-            "../assets/images/shahrag-3.webp",
-            "../assets/images/shahrag-4.webp"
+            "assets/images/shahrag-1.webp",
+            "assets/images/shahrag-2.webp",
+            "assets/images/shahrag-3.webp",
+            "assets/images/shahrag-4.webp"
         ]
     },
     {
@@ -140,10 +140,10 @@ const PERFORMANCES = [
         fa: { title: "لوتری‌ها", director: "سیما ‌شکری", venue: "تئاتر آبی", when: "از ۴ آبان تا ۱۵ آبان · ساعت ۱۸:۳۰", desc: "زنی در طول دوران جنگ‌های مذهبی آلمان، دو پسر خود را از دست می‌دهد و برای زنده ماندن تنها دخترش تلاش می‌کند.", address: "خیابان ولیعصر بالاتر از چهارراه طالقانی، بعد از کوچه ریاض، پلاک ۱۵۹۵" },
         en: { title: "lotteries", director: "Sima Shokri", venue: "Blue theatre", when: "From 25 Dec Until 6 Nov · 18:30", desc: "During the German religious wars, a woman loses her two sons and struggles to keep her only daughter alive.", address: "Valiasr Street, above Taleghani Intersection, past Riaz Alley, No. 1595" },
         gallery: [
-            "../assets/images/lotteries-1.webp",
-            "../assets/images/lotteries-2.webp",
-            "../assets/images/lotteries-3.webp",
-            "../assets/images/lotteries-4.webp"
+            "assets/images/lotteries-1.webp",
+            "assets/images/lotteries-2.webp",
+            "assets/images/lotteries-3.webp",
+            "assets/images/lotteries-4.webp"
         ]
     },
     {
@@ -155,10 +155,10 @@ const PERFORMANCES = [
         fa: { title: "ساحره سوزان", director: "ستاره ‌افشون", venue: "تئاتر مرکزی", when: "از ۴ آبان تا ۱۵ آبان · ساعت ۱۸:۳۰", desc: "اتفاقات نمایش برگرفته از وقایع تاریخی در شهر سْیلِم ایالت ماساچوست آمریکاست.", address: "رشت، بلوار انصاری، بلوار احمدزاده، جنب بوستان ملت" },
         en: { title: "Sahrah Suzanne", director: "Setareh Afshon", venue: "Center theatre", when: "From 25 Dec Until 6 Nov · 18:30", desc: "The events in the play are based on historical occurrences in the town of Salem, Massachusetts, USA.", address: "Rasht, Ansari Blvd., Ahmadzadeh Blvd., next to Mellat Park" },
         gallery: [
-            "../assets/images/sahrahSuzanne-1.webp",
-            "../assets/images/sahrahSuzanne-2.webp",
-            "../assets/images/sahrahSuzanne-3.webp",
-            "../assets/images/sahrahSuzanne-4.webp"
+            "assets/images/sahrahSuzanne-1.webp",
+            "assets/images/sahrahSuzanne-2.webp",
+            "assets/images/sahrahSuzanne-3.webp",
+            "assets/images/sahrahSuzanne-4.webp"
         ]
     },
 
@@ -232,7 +232,7 @@ const playCard = (t, play) => {
 const performanceCard = (t, show) => {
     const info = show[state.lang];
     const poster = show.image
-        ? `<img src="${show.image}" alt="${info.title}" loading="lazy">`
+        ? `<img src="${ROOT}${show.image}" alt="${info.title}" loading="lazy">`
         : t.pp;
     const title = info ? info.title : t.ft;
     const credit = info ? `${info.director} · ${info.venue}` : t.fd;
@@ -242,7 +242,7 @@ const performanceCard = (t, show) => {
 const articleCard = (t, article) => {
     const info = article[state.lang];
     const thumb = article.image
-        ? `<img src="${article.image}" alt="${info.title}" loading="lazy">`
+        ? `<img src="${ROOT}${article.image}" alt="${info.title}" loading="lazy">`
         : t.im;
     const label = info ? `${info.kind} · ${info.date}` : t[article.tag];
 
