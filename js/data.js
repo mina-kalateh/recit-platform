@@ -53,7 +53,7 @@ const PLAYS = [
         id: "night-on-the-wet-pavement",
         tag: "t3",
         buy: "https://taaghche.com/book/201153/%D8%B4%D8%A8-%D8%B1%D9%88%DB%8C-%D8%B3%D9%86%DA%AF%D9%81%D8%B1%D8%B4-%D8%AE%DB%8C%D8%B3",
-        image: "../assets/images/night-on-the-wet-pavement.webp",
+        image: "assets/images/night-on-the-wet-pavement.webp",
         fa: { title: "شب روی سنگفرش خیس", author: "اکبر رادی", year: "۱۴۰۲", desc: "کتاب شب روی سنگفرش خیس نمایشنامه‌ای است که توسط «غلامحسین مجلسی»، استاد بازنشستۀ ادبیات روایت می­‌شود و وقایع داستان حول محور خانوادۀ او، دخترش «نوشین» و خواهرش «رخساره» پیش می‌رود." },
         en: { title: "Night on the Wet Pavement", author: "Akbar Radi", year: "1402", desc: "The book *Night on the Wet Pavement* is a play narrated by Gholamhossein Majlesi, a retired literature professor; the events of the story revolve around his family—his daughter, Nooshin, and his sister, Rokhsareh." }
 
@@ -65,7 +65,7 @@ const PERFORMANCES = [
         status: "now",
         genre: "g3",
         tiwall: "https://www.tiwall.com/p/ghatl.emarat6",
-        image: "../assets/images/the-murder-of-mr-haversham.webp",
+        image: "assets/images/the-murder-of-mr-haversham.webp",
         fa: { title: "قتل آقای هاورشام", director: "فراز ‌غلامی", venue: "پردیس تئاتر موسیقی شهرزاد", when: "از ۴ شهریور · ساعت ۱۸:۰۰", desc: "وقتی در یک شب همه چیز برای یک گروه تئاتر و مخاطبانش به بدترین شکل ممکن پیش می رود.", address: "خیابان حافظ، خیابان نوفل‌لوشاتو،‌ بعد از سفارت ایتالیا، شماره ۷۶" },
         en: { title: "The Murder of Mr Haversham", director: "Faraz Gholami", venue: "Shahrzad theater", when: "From 26 Aug · 18:00", desc: "One night, everything goes wrong in the worst possible way for a theatre company and its audience.", address: "No. 76, Neauphle-le-Château St., Hafez St., after the Italian Embassy" },
         gallery: [
