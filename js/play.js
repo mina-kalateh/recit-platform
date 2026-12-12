@@ -14,7 +14,7 @@ function renderPlay(t) {
     detailBox.innerHTML = `
         <a class="mu" href="plays.html">${t.plBack}</a>
         <div class="detail">
-            <div class="ph cover"><img src="${play.image}" alt="${info.title}"></div>
+            <div class="ph cover"><img src="${ROOT}${play.image}" alt="${info.title}"></div>
             <div class="di">
                 <span class="tag">${t[play.tag]}</span>
                 <h1 class="hd">${info.title}</h1>
